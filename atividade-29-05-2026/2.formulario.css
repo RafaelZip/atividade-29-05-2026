@@ -1,0 +1,39 @@
+body
+{
+  background-color: rgb(204, 224, 216); 
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 
+{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+h2
+{
+  font-family: Arial, Helvetica, sans-serif; 
+  text-align: left;
+}
+
+div
+{
+   width: 500px;
+   margin: auto;
+   border: 3px solid #0b0b0b; 
+}
+
+.container
+{
+  margin: 40px auto; 
+  background-color: rgb(188, 224, 212);
+  border-radius: 15px;
+  box-shadow: 0px 0px 20px;
+}
+
+img
+{
+  display: block;
+  margin: auto;
+  width: 100%;
+}
