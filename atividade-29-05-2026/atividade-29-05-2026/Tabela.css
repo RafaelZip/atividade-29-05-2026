@@ -1,0 +1,15 @@
+    table, th, td 
+    {
+      border: 1px solid;
+    }
+
+    h1, h2
+    {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      text-align: center;  
+    }
+
+    body
+    {
+        background-color: rgb(0, 252, 168);
+    }
